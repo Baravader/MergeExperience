@@ -20,6 +20,9 @@ public class Module1Servlet extends HttpServlet {
         PrintWriter out = response.getWriter();
         out.println("<html><body>");
         out.println("<h1>" + message + "</h1>");
+        out.print("<a href=\"/module4\"> ←Модуль 4</a>");
+        out.print("&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;");
+        out.print("<a href=\"/module2\"> Модуль 2→</a>");
 
         out.println("<table>");
         for (Module1Topics value : Module1Topics.values())
